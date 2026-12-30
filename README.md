@@ -1,8 +1,8 @@
 # Lab10Web - Praktikum 10: PHP OOP dan Framework Modular
 
-Nama  : (isi nama)
-NIM   : (isi NIM)
-Kelas : (isi kelas)
+Nama  : Tiara Az Zahra
+NIM   : 312510070
+Kelas : I253B
 
 ## Deskripsi
 Di praktikum ini saya belajar OOP di PHP (class, object, constructor, visibility), lalu membuat class library `Form` dan `Database`. Dua class itu saya pakai di aplikasi CRUD artikel dan kategori yang strukturnya sudah modular. Semua halaman modul lewat `index.php`, jadi URL-nya lebih rapi, contohnya `/lab10_php_oop/artikel/tambah`.
