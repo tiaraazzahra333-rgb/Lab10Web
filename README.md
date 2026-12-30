@@ -1,8 +1,8 @@
 # Lab10Web - Praktikum 10: PHP OOP dan Framework Modular
 
-- Nama  : (isi nama)
-- NIM   : (isi NIM)
-- Kelas : (isi kelas)
+- Nama  : Tiara Az Zahra
+- NIM   : 312510070
+- Kelas : I253B
 - Mata Kuliah : Pemrograman Web
 
 ---
